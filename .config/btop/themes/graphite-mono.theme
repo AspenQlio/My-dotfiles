@@ -1,0 +1,81 @@
+# Theme: graphite-mono
+# Graphite Mono — monochrome palette derived from HyDE theme.dcol
+
+# Main bg
+theme[main_bg]="#191919"
+
+# Main text color
+theme[main_fg]="#FFFFFF"
+
+# Title color for boxes
+theme[title]="#FFFFFF"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#FCFCFC"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#383838"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#FFFFFF"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#636363"
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#949494"
+
+# Cpu box outline color
+theme[cpu_box]="#2B2B2B"
+
+# Memory/disks box outline color
+theme[mem_box]="#2B2B2B"
+
+# Net up/down box outline color
+theme[net_box]="#2B2B2B"
+
+# Processes box outline color
+theme[proc_box]="#2B2B2B"
+
+# Box divider line and small boxes line color
+theme[div_line]="#3D3D3D"
+
+# Temperature graph colors
+theme[temp_start]="#828282"
+theme[temp_mid]="#B8B8B8"
+theme[temp_end]="#FFFFFF"
+
+# CPU graph colors
+theme[cpu_start]="#636363"
+theme[cpu_mid]="#B8B8B8"
+theme[cpu_end]="#FCFCFC"
+
+# Mem/Disk free meter
+theme[free_start]="#636363"
+theme[free_mid]="#B8B8B8"
+theme[free_end]="#FCFCFC"
+
+# Mem/Disk cached meter
+theme[cached_start]="#828282"
+theme[cached_mid]="#B8B8B8"
+theme[cached_end]="#FFFFFF"
+
+# Mem/Disk available meter
+theme[available_start]="#636363"
+theme[available_mid]="#B8B8B8"
+theme[available_end]="#FCFCFC"
+
+# Mem/Disk used meter
+theme[used_start]="#3D3D3D"
+theme[used_mid]="#949494"
+theme[used_end]="#D6D6D6"
+
+# Download graph colors
+theme[download_start]="#636363"
+theme[download_mid]="#B8B8B8"
+theme[download_end]="#FFFFFF"
+
+# Upload graph colors
+theme[upload_start]="#3D3D3D"
+theme[upload_mid]="#949494"
+theme[upload_end]="#D6D6D6"

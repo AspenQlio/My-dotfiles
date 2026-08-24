@@ -9,6 +9,9 @@
 #  Aliases 
 # Override aliases here in '$ZDOTDIR/.zshrc' (already set in .zshenv)
 
+# Clear the terminal and show system info
+alias clear="/usr/bin/clear && fastfetch"
+
 # # Helpful aliases
 # alias c='clear'                                                        # clear terminal
 # alias l='eza -lh --icons=auto'                                         # long list
