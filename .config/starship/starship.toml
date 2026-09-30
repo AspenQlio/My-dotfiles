@@ -93,38 +93,38 @@ continuation_prompt = '▶▶ '
 
 #NOTE: you can customize the symbols, e.g:
 # [character]
-# success_symbol = "[  ]($bold fg:#f8f8f2)"
-# error_symbol = "[ ➤ ]($bold fg:#fb4934)"
+# success_symbol = "[  ]($bold fg:white)"
+# error_symbol = "[ ➤ ]($bold fg:white)"
 
 [directory]
 disabled = false
-format = "[$path](bold fg:#8be9fd)"
+format = "[$path](bold fg:white)"
 truncate_to_repo = false
 # home_symbol = "" 
 
 [git_branch]
-format = " [  $branch](fg:#9198a1)"
+format = " [  $branch](fg:white)"
 
 [git_status]
 ahead = '⇡${count}'
 behind = '⇣${count}'
 diverged = '⇕⇡${ahead_count}⇣${behind_count}'
-format = '[[( $all_status$ahead_behind )](fg:#769ff0)]($style)'
-style = "bg:#394260"
+format = '[[( $all_status$ahead_behind )](fg:white)]($style)'
+style = "bg:black"
 
 
 [time]
 disabled = false
-format = '[[  $time ](fg:#a0a9cb )]($style)'
+format = '[[  $time ](fg:white )]($style)'
 time_format = "%R"                            # Hour:Minute Format
 
 [deno]
-format = " [deno](italic) [ ](green bold)"
+format = " [deno](italic) [ ](bold white)"
 version_format = "${raw}"
 
 [lua]
 format = " [lua](italic) [${symbol}]($style)"
-style = "bold bright-yellow"
+style = "bold white"
 symbol = "⨀ "
 version_format = "${raw}"
 
@@ -132,136 +132,136 @@ version_format = "${raw}"
 detect_extensions = []
 detect_files = ["package-lock.json", "yarn.lock"]
 detect_folders = ["node_modules"]
-format = "[ ](bold bright-green)"
+format = "[ ](bold white)"
 version_format = "${raw}"
 
 [python]
 format = "[${symbol}(${virtualenv}) ${version}]($style)"
-style = "bold bright-yellow"
-symbol = "[ ](bold bright-blue)"
+style = "bold white"
+symbol = "[ ](bold white)"
 version_format = "${raw}"
 
 [ruby]
 format = " [rb](italic) [${symbol}]($style)"
-style = "bold red"
+style = "bold white"
 symbol = " "
 version_format = "${raw}"
 
 [rust]
-style = "bold bright-red"
+style = "bold white"
 format = " rs(italic) $symbol($style)"
 symbol = " "
 
 [swift]
 format = " [sw](italic) [${symbol}]($style)"
-style = "bold bright-red"
+style = "bold white"
 symbol = " "
 version_format = "${raw}"
 
 [aws]
 disabled = true
 format = " [aws](italic) [$symbol $profile $region]($style)"
-style = "bold blue"
+style = "bold white"
 symbol = " "
 
 [buf]
-style = "bold bright-red"
+style = "bold white"
 format = " [buf](italic) [$symbol $buf_version]($style)"
 symbol = "■ "
 
 [c]
-style = "bold bright-cyan"
+style = "bold white"
 format = " [$symbol(-$name)]($style)"
 symbol = "ℂ "
 
 [cpp]
-style = "bold bright-cyan"
+style = "bold white"
 format = " [cpp](italic) [$symbol]($style)"
 symbol = " "
 
 [kotlin]
 format = " [kotlin](italic) [$symbol]($style)"
-style = "bold bright-red"
+style = "bold white"
 symbol = " "
 
 [ocaml]
 format = " [ocaml](italic) [$symbol]($style)"
-style = "bold bright-yellow"
+style = "bold white"
 symbol = " "
 
 [perl]
 format = " [perl](italic) [$symbol]($style)"
-style = "bold bright-cyan"
+style = "bold white"
 symbol = " "
 
 [php]
 format = " [php](italic) [$symbol]($style)"
-style = "bold bright-red"
+style = "bold white"
 symbol = " "
 
 [pixi]
 format = " [pixi](italic) [$symbol]($style)"
-style = "bold bright-yellow"
+style = "bold white"
 symbol = "pixi "
 
 [rlang]
 format = " [rlang](italic) [$symbol]($style)"
-style = "bold bright-cyan"
+style = "bold white"
 symbol = " "
 
 [meson]
 format = " [meson](italic) [$symbol]($style)"
-style = "bold bright-red"
+style = "bold white"
 symbol = "meson "
 
 [conda]
-style = "bold bright-red"
+style = "bold white"
 format = " conda [$symbol$environment]($style)"
 symbol = "◯ "
 
 [dart]
-style = "bold bright-cyan"
+style = "bold white"
 format = " dart [$symbol]($style)"
 symbol = " "
 
 
 [elixir]
-style = "bold bright-yellow"
+style = "bold white"
 format = " exs [$symbol OTP $otp_version ]($style)"
 symbol = " "
 
 [elm]
-style = "bold bright-red"
+style = "bold white"
 format = " elm [$symbol]($style)"
 symbol = "◩ "
 
 [golang]
-style = "bold bright-blue"
+style = "bold white"
 format = " go [$symbol]($style)"
 symbol = "∩ "
 
 [haskell]
-style = "bold bright-yellow"
+style = "bold white"
 format = " hs [$symbol]($style)"
 symbol = "❯λ "
 
 [java]
-style = "bold bright-red"
+style = "bold white"
 format = " java [${symbol}]($style)"
 symbol = " "
 
 [julia]
-style = "bold bright-cyan"
+style = "bold white"
 format = " jl [$symbol]($style)"
 symbol = "◎ "
 
 [memory_usage]
-style = "bold bright-cyan"
+style = "bold white"
 format = " mem [${ram}( ${swap})]($style)"
 symbol = "▪▫▪ "
 
 [nim]
-style = "bold bright-yellow"
+style = "bold white"
 format = " nim [$symbol]($style)"
 symbol = "▴▲▴ "
 
@@ -274,13 +274,13 @@ symbol = ' '
 unknown_msg = '[◌](bold dimmed ellow)'
 
 [spack]
-style = "bold bright-yellow"
+style = "bold white"
 format = " spack [$symbol$environment]($style)"
 symbol = "◇ "
 
 
 [zig]
-style = "bold bright-yellow"
+style = "bold white"
 format = " zig [$symbol]($style)"
 symbol = " "
 
@@ -290,116 +290,116 @@ format = " scala [$symbol]($style)"
 symbol = " "
 
 [singularity]
-style = "bold bright-yellow"
+style = "bold white"
 format = " [singularity](italic) [$symbol]($style)"
 symbol = "singularity "
 
 [kubernetes]
-style = "bold bright-cyan"
+style = "bold white"
 format = " [kubernetes](italic) [$symbol]($style)"
 symbol = " "
 
 [vcsh]
-style = "bold bright-red"
+style = "bold white"
 format = " [vcsh](italic) [$symbol]($style)"
 symbol = "vcsh "
 
 [cobol]
-style = "bold bright-yellow"
+style = "bold white"
 format = " [cobol](italic) [$symbol]($style)"
 symbol = "cobol "
 
 [daml]
-style = "bold bright-cyan"
+style = "bold white"
 format = " [daml](italic) [$symbol]($style)"
 symbol = "daml "
 
 [dotnet]
-style = "bold bright-red"
+style = "bold white"
 format = " [dotnet](italic) [$symbol]($style)"
 symbol = ".NET "
 
 [erlang]
-style = "bold bright-yellow"
+style = "bold white"
 format = " [erlang](italic) [$symbol]($style)"
 symbol = " "
 
 [fennel]
-style = "bold bright-cyan"
+style = "bold white"
 format = " [fennel](italic) [$symbol]($style)"
 symbol = " "
 
 [haxe]
-style = "bold bright-red"
+style = "bold white"
 format = " [haxe](italic) [$symbol]($style)"
 symbol = " "
 
 [helm]
-style = "bold bright-yellow"
+style = "bold white"
 format = " [helm](italic) [$symbol]($style)"
 symbol = "helm "
 
 [opa]
-style = "bold bright-cyan"
+style = "bold white"
 format = " [opa](italic) [$symbol]($style)"
 symbol = "opa "
 
 [pulumi]
 format = " [pulumi](italic) [$symbol]($style)"
-style = "bold bright-red"
+style = "bold white"
 symbol = "pulumi "
 
 [purescript]
-style = "bold bright-yellow"
+style = "bold white"
 format = " [purescript](italic) [$symbol]($style)"
 symbol = " "
 
 [raku]
-style = "bold bright-cyan"
+style = "bold white"
 format = " [raku](italic) [$symbol]($style)"
 symbol = "raku "
 
 [red]
-style = "bold bright-red"
+style = "bold white"
 format = " [red](italic) [$symbol]($style)"
 symbol = "red "
 
 [solidity]
-style = "bold bright-yellow"
+style = "bold white"
 format = " [solidity](italic) [$symbol]($style)"
 symbol = " "
 
 [terraform]
-style = "bold bright-cyan"
+style = "bold white"
 format = " [terraform](italic) [$symbol]($style)"
 symbol = "terraform "
 
 [vlang]
 format = " [vlang](italic) [$symbol]($style)"
-style = "bold bright-red"
+style = "bold white"
 symbol = "vlang "
 
 [vagrant]
 format = " [vagrant](italic) [$symbol]($style)"
-style = "bold bright-yellow"
+style = "bold white"
 symbol = "vagrant "
 
 [gcloud]
 format = " [gcloud](italic) [$symbol]($style)"
-style = "bold bright-cyan"
+style = "bold white"
 symbol = "gcloud "
 
 [openstack]
 format = " [openstack](italic) [$symbol]($style)"
-style = "bold bright-red"
+style = "bold white"
 symbol = "openstack "
 
 [azure]
 format = " [azure](italic) [$symbol]($style)"
-style = "bold bright-yellow"
+style = "bold white"
 symbol = " "
 
 [crystal]
 format = " [crystal](italic) [$symbol]($style)"
-style = "bold bright-cyan"
+style = "bold white"
 symbol = " "

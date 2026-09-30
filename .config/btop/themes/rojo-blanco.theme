@@ -1,0 +1,80 @@
+# Tema Rojo y Blanco para btop — por Santi para Aspen
+# Fondo oscuro, texto blanco, acentos rojos.
+
+# ── Fondo y texto principal ────────────────────────────────
+theme[main_bg]="#1a0000"
+theme[main_fg]="#FFFFFF"
+
+# ── Títulos y highlights ──────────────────────────────────
+theme[title]="#FF3333"
+theme[hi_fg]="#FF0000"
+
+# ── Selección de proceso ──────────────────────────────────
+theme[selected_bg]="#4a0000"
+theme[selected_fg]="#FFFFFF"
+
+# ── Texto inactivo ────────────────────────────────────────
+theme[inactive_fg]="#663333"
+
+# ── Texto sobre gráficos ──────────────────────────────────
+theme[graph_text]="#CC0000"
+
+# ── Fondo de medidores ────────────────────────────────────
+theme[meter_bg]="#330000"
+
+# ── Misc procesos (mini gráficos CPU, estado, etc.) ───────
+theme[proc_misc]="#FF4444"
+
+# ── Bordes de cajas ──────────────────────────────────────
+theme[cpu_box]="#990000"
+theme[mem_box]="#990000"
+theme[net_box]="#990000"
+theme[proc_box]="#990000"
+
+# ── Líneas divisoria ─────────────────────────────────────
+theme[div_line]="#660000"
+
+# ── Temperatura (frío → caliente) ─────────────────────────
+theme[temp_start]="#660000"
+theme[temp_mid]="#FF3333"
+theme[temp_end]="#FFFFFF"
+
+# ── CPU ──────────────────────────────────────────────────
+theme[cpu_start]="#660000"
+theme[cpu_mid]="#FF0000"
+theme[cpu_end]="#FFFFFF"
+
+# ── Memoria / Disco: libre ───────────────────────────────
+theme[free_start]="#330000"
+theme[free_mid]="#FF3333"
+theme[free_end]="#FFFFFF"
+
+# ── Memoria / Disco: cacheado ────────────────────────────
+theme[cached_start]="#FF0000"
+theme[cached_mid]="#FFFFFF"
+theme[cached_end]="#FF3333"
+
+# ── Memoria / Disco: disponible ──────────────────────────
+theme[available_start]="#FF3333"
+theme[available_mid]="#FF0000"
+theme[available_end]="#FFFFFF"
+
+# ── Memoria / Disco: usado ───────────────────────────────
+theme[used_start]="#FFFFFF"
+theme[used_mid]="#FF0000"
+theme[used_end]="#CC0000"
+
+# ── Red: descarga ────────────────────────────────────────
+theme[download_start]="#FF0000"
+theme[download_mid]="#FFFFFF"
+theme[download_end]="#FF3333"
+
+# ── Red: subida ──────────────────────────────────────────
+theme[upload_start]="#FFFFFF"
+theme[upload_mid]="#FF0000"
+theme[upload_end]="#CC0000"
+
+# ── Procesos: gradiente ──────────────────────────────────
+theme[process_start]="#660000"
+theme[process_mid]="#FF0000"
+theme[process_end]="#FFFFFF"

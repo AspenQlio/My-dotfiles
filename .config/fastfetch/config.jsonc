@@ -16,36 +16,36 @@
     {
       "type": "custom",
       "key": "|| 改善 ||",
-      "keyColor": "#71c8a6"
+      "keyColor": "red"
     },
     "break",
     {
       "type": "custom",
       "key": "  Powewed by Archlinux (≧◡≦)",
-      "keyColor": "blue"
+      "keyColor": "red"
     },
     {
       "type": "kernel",
       "key": " ",
-      "keyColor": "dim_"
+      "keyColor": "red"
     },
     {
       "type": "cpu",
       "key": " ",
-      "keyColor": "yellow",
+      "keyColor": "red",
       "format": "{}"
     },
     {
       "type": "memory",
       "key": " ",
-      "keyColor": "green",
+      "keyColor": "red",
       "format": "{used} of {total} [{percentage}]"
     },
     {
       "type": "packages",
       "format": "{} (pacman)",
       "key": " ",
-      "keyColor": "magenta"
+      "keyColor": "red"
     },
     {
       "type": "uptime",

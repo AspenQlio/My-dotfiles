@@ -1,0 +1,61 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "source": "~/.config/fastfetch/saturn.txt",
+    "type": "file",
+    "padding": {
+      "top": 1,
+      "left": 2,
+      "right": 2
+    }
+  },
+  "display": {
+    "separator": " "
+  },
+  "modules": [
+    {
+      "type": "custom",
+      "key": "|| 改善 ||",
+      "keyColor": "white"
+    },
+    "break",
+    {
+      "type": "custom",
+      "key": "  Powewed by Archlinux (≧◡≦)",
+      "keyColor": "red"
+    },
+    {
+      "type": "kernel",
+      "key": " ",
+      "keyColor": "white"
+    },
+    {
+      "type": "cpu",
+      "key": " ",
+      "keyColor": "white",
+      "format": "{}"
+    },
+    {
+      "type": "memory",
+      "key": " ",
+      "keyColor": "white",
+      "format": "{used} of {total} [{percentage}]"
+    },
+    {
+      "type": "packages",
+      "format": "{} (pacman)",
+      "key": " ",
+      "keyColor": "red"
+    },
+    {
+      "type": "uptime",
+      "key": " ",
+      "keyColor": "red"
+    },
+    "break",
+    {
+      "type": "colors",
+      "symbol": "circle"
+    }
+  ]
+}

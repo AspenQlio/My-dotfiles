@@ -16,7 +16,7 @@
     {
       "type": "custom",
       "key": "|| 改善 ||",
-      "keyColor": "#71c8a6"
+      "keyColor": "red"
     },
     "break",
     {

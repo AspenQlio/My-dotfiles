@@ -1,1 +1,35 @@
-/* User custom styles */
+/* User Custom Styling - Nothing Theme */
+window#waybar {
+    background-color: #E64553;
+    color: #FFFFFF;
+}
+
+/* Apply to all modules to ensure white text */
+#waybar * {
+    color: #FFFFFF;
+}
+
+/* Tooltips */
+tooltip {
+    background: #E64553;
+    color: #FFFFFF;
+}
+
+tooltip * {
+    color: #FFFFFF;
+}
+
+/* Optional: Make module backgrounds transparent so the red bar shows through, 
+   or slightly darker red/white for contrast */
+.modules-left > widget > *,
+.modules-center > widget > *,
+.modules-right > widget > * {
+    background-color: transparent;
+    border: none;
+}
+
+/* Remove HyDE's floating pill backgrounds to enforce the solid red bar */
+#workspaces, #clock, #battery, #pulseaudio, #network, #tray, #custom-updates {
+    background: transparent;
+    box-shadow: none;
+}

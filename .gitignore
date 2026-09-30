@@ -1,0 +1,77 @@
+# Este repo se publica en GitHub. Las reglas de abajo evitan que una clave o un
+# secreto lleguen a un commit por accidente.
+
+# --- Claves privadas y certificados ---
+.ssh/
+id_rsa
+id_rsa.*
+id_ecdsa
+id_ecdsa.*
+id_ed25519
+id_ed25519.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.keystore
+
+# --- Gestores de contrasenas y secretos cifrados ---
+*.kdbx
+*.kdb
+*.age
+*.gpg
+.gnupg/
+secrets.*
+*.secret
+
+# --- Variables de entorno ---
+.env
+.env.*
+!.env.example
+
+# --- Credenciales de servicios en la nube ---
+.netrc
+.aws/
+.azure/
+.config/gcloud/
+.config/gh/
+*.kdbx.tmp
+login.keyring
+*.keyring
+
+# --- Historial de shell ---
+.bash_history
+.zsh_history
+.fish_history
+.python_history
+.node_repl_history
+.mysql_history
+.psql_history
+
+# --- Respaldos y archivos temporales ---
+*.bak
+*.orig
+*~
+*.swp
+*.swo
+*.tmp
+*.log
+*.rej
+
+# --- Cache y estado generado ---
+.cache/
+__pycache__/
+*.pyc
+node_modules/
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.Trash-*
+.Trash-*/
+
+# --- Estado local de herramientas ---
+.config/fish/fish_history
+.config/kitty/kitty.log
