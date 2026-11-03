@@ -2,6 +2,17 @@
 
 My Arch Linux dotfiles — HyDE (Hyprland) desktop configuration, shell setup, and app configs.
 
+## Screenshots
+
+The "Nothing" monochrome theme (black, white and a single red accent) applied across the desktop:
+
+| Desktop | Terminal (fastfetch) | Editor (Neovim / LazyVim) |
+|---|---|---|
+| ![Hyprland desktop](screenshots/desktop.png) | ![kitty running fastfetch](screenshots/terminal.png) | ![Neovim with LazyVim](screenshots/nvim.png) |
+
+Captured on a single 1920x1080 laptop display with Wayland, Hyprland 0.56 and kitty 0.49.
+The network name in the status bar is blurred on purpose.
+
 ## Structure
 
 The repo mirrors the home directory layout so it can be symlinked or copied directly:
@@ -35,6 +46,24 @@ The repo mirrors the home directory layout so it can be symlinked or copied dire
 ## Restore
 
 Symlink-based restore (recommended):
+
+```bash
+git clone https://github.com/AspenQlio/My-dotfiles.git ~/dotfiles
+cd ~/dotfiles
+./install.sh
+```
+
+`install.sh` is idempotent and never deletes anything: if a file already exists
+where a symlink should go, it asks first and moves the original to
+`~/.dotfiles-backup/<timestamp>/`. Useful flags:
+
+```bash
+./install.sh --dry-run   # print what would change, touch nothing
+./install.sh --yes       # back up and link without prompting
+./install.sh --unlink    # remove only the symlinks that point into this repo
+```
+
+Doing it by hand is also fine:
 
 ```bash
 git clone https://github.com/AspenQlio/My-dotfiles.git ~/dotfiles
